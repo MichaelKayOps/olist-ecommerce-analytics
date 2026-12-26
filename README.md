@@ -1,9 +1,19 @@
 # Olist E-Commerce Analytics
-### Sales Performance, Delivery Reliability, & Repeat Purchasing
+### Sales Performance, Delivery Reliability & Repeat Purchasing
 
-An end-to-end SQL Server and Power BI analytics project examining Olist’s revenue performance, customer acquisition, delivery reliability, customer satisfaction, and repeat purchasing.
+An end-to-end SQL Server and Power BI project examining Olist’s revenue, customer acquisition, delivery reliability, customer satisfaction and repeat purchasing.
 
-**Key result:** Revenue grew 22.4% in 2018 versus 2017, but only 3.0% of the 93,358 customers with at least one delivered order made another delivered purchase. Delivery performance was strong overall at 91.9% on time, while late seller handover increased the likelihood of a late customer delivery approximately 4.7 times.
+## Key Findings
+- **Retention is the main gap:** Only 3.0% of 93,358 customers with a delivered order made another delivered purchase.
+- **Satisfaction doesn’t explain it alone:** Even 5-star reviewers repeated at only 3.5%.
+- **Delivery was mostly reliable:** 91.9% of deliveries arrived on time.
+- **Late seller handover matters:** It is linked to about 4.7 times the likelihood of late delivery.
+
+## Key Recommendations
+- **Win more second purchases:** Test recommendations, reorder reminders and incentives against a control group, then scale what adds profit.
+- **Improve seller dispatch:** Flag repeat late sellers and send reminders before shipping deadlines.
+- **Investigate location delays:** Start with states such as Maranhão.
+- **Measure progress:** Track repeat purchases, added profit, late handovers and late deliveries.
 
 **Technical walkthrough:** See [`Documentation/technical_process.md`](Documentation/technical_process.md) for the full SQL workflow, validation queries, data-modelling decisions, DAX measures, and dashboard development process.
 
